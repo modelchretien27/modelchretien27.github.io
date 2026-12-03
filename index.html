@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio professionnel de Chrétien Nkoue Mbangue, Research, MEAL and Data Analyst.">
+<title>Chrétien Nkoue Mbangue | Research, MEAL & Data Analyst</title>
+
+<style>
+:root {
+  --navy: #142b49;
+  --blue: #2463a5;
+  --gold: #d5a849;
+  --light: #f4f7fb;
+  --text: #26364a;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: white;
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 19px; font-weight: bold; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-size: 14px;
+}
+nav a:hover { color: var(--gold); }
+.lang {
+  background: var(--gold);
+  border: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.hero {
+  background: linear-gradient(120deg,#142b49,#245b8e);
+  color: white;
+  padding: 100px 8%;
+  text-align: center;
+}
+.hero h1 { font-size: clamp(30px,5vw,48px); margin-bottom: 15px; }
+.hero h2 { color: #f0c96c; font-size: 22px; }
+.hero p { max-width: 750px; margin: 20px auto; }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #142b49;
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+section { padding: 65px 8%; }
+section:nth-child(even) { background: var(--light); }
+.section-title {
+  text-align: center;
+  color: var(--navy);
+  font-size: 29px;
+  margin-bottom: 35px;
+}
+.about { max-width: 850px; margin: auto; text-align: center; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 9px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+.card h3 { color: var(--blue); margin-bottom: 12px; }
+.tag {
+  display: inline-block;
+  background: #e8eff8;
+  color: var(--navy);
+  padding: 5px 11px;
+  border-radius: 20px;
+  margin: 5px;
+  font-size: 13px;
+}
+.timeline { max-width: 850px; margin: auto; }
+.timeline article {
+  border-left: 3px solid var(--gold);
+  padding: 5px 0 25px 22px;
+  margin-left: 10px;
+}
+.timeline h3 { color: var(--blue); }
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
+@media(max-width:700px) {
+  header { justify-content: center; text-align: center; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; }
+  .hero { padding: 70px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CNM | PROFESSIONAL PORTFOLIO</div>
+  <nav>
+    <a href="#about" data-fr="Profil" data-en="About">Profil</a>
+    <a href="#skills" data-fr="Compétences" data-en="Skills">Compétences</a>
+    <a href="#experience" data-fr="Expérience" data-en="Experience">Expérience</a>
+    <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
+  </nav>
+  <button class="lang" onclick="toggleLanguage()">EN / FR</button>
+</header>
+
+<div class="hero">
+  <h1>CHRÉTIEN NKOUE MBANGUE</h1>
+  <h2 data-fr="Research, MEAL & Data Analyst"
+      data-en="Research, MEAL & Data Analyst">
+      Research, MEAL & Data Analyst
+  </h2>
+  <p data-fr="Spécialiste en recherche, suivi-évaluation et analyse des données. Je transforme les données en informations utiles pour améliorer la prise de décision et la performance des programmes de développement."
+     data-en="Specialist in research, monitoring, evaluation and data analytics. I transform data into useful insights to improve decision-making and development programme performance.">
+     Spécialiste en recherche, suivi-évaluation et analyse des données. Je transforme les données en informations utiles pour améliorer la prise de décision et la performance des programmes de développement.
+  </p>
+  <a href="#projects" class="btn"
+     data-fr="Découvrir mes réalisations"
+     data-en="Explore my projects">Découvrir mes réalisations</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title" data-fr="À propos de moi" data-en="About Me">À propos de moi</h2>
+  <div class="about">
+    <p data-fr="Professionnel du développement avec plus de 9 années d'expérience dans la recherche, le suivi-évaluation, la gestion de données et l'accompagnement des programmes communautaires et de santé publique. Mon parcours m'a permis de contribuer à des interventions dans plusieurs régions du Cameroun, notamment dans le domaine de la santé et du développement communautaire."
+       data-en="Development professional with over 9 years of experience in research, monitoring and evaluation, data management and support to community and public health programmes. My professional experience includes interventions across several regions of Cameroon, particularly in public health and community development.">
+       Professionnel du développement avec plus de 9 années d'expérience dans la recherche, le suivi-évaluation, la gestion de données et l'accompagnement des programmes communautaires et de santé publique. Mon parcours m'a permis de contribuer à des interventions dans plusieurs régions du Cameroun, notamment dans le domaine de la santé et du développement communautaire.
+    </p>
+    <p style="margin-top:18px" data-fr="Formation en sciences politiques, option Administration et politiques publiques, complétée par des certifications en Data Analytics et en management de proximité."
+       data-en="Academic background in Political Science, Public Administration and Public Policy, complemented by certifications in Data Analytics and Proximity Management.">
+       Formation en sciences politiques, option Administration et politiques publiques, complétée par des certifications en Data Analytics et en management de proximité.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title" data-fr="Compétences techniques" data-en="Technical Skills">Compétences techniques</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>MEAL & Research</h3>
+      <p>Monitoring & Evaluation, Research, Accountability, Learning, Reporting, Indicator Tracking.</p>
+    </div>
+    <div class="card">
+      <h3>Data Analytics</h3>
+      <p>Advanced Excel, Power BI, SPSS, Python, R and SQL (learning).</p>
+    </div>
+    <div class="card">
+      <h3>Data Collection</h3>
+      <p>KoboToolbox, DHIS2, Data Quality Assurance, Data Validation and Auditing.</p>
+    </div>
+    <div class="card">
+      <h3>Programme Management</h3>
+      <p>Project Monitoring, Performance Analysis, Reporting and Community Development.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title" data-fr="Expérience professionnelle" data-en="Professional Experience">Expérience professionnelle</h2>
+  <div class="timeline">
+    <article>
+      <h3>ACMS – Monitoring & Evaluation Officer</h3>
+      <p>Programme SEMBE I | 2024–2025</p>
+      <p data-fr="Suivi des indicateurs, validation des données, contrôle qualité et accompagnement des activités de santé publique."
+         data-en="Indicator monitoring, data validation, quality assurance and support to public health activities.">
+         Suivi des indicateurs, validation des données, contrôle qualité et accompagnement des activités de santé publique.
+      </p>
+    </article>
+    <article>
+      <h3>PASSR II / CoRD – Research, Monitoring & Evaluation</h3>
+      <p>2025</p>
+      <p data-fr="Appui à la recherche, au suivi-évaluation et à la coordination des activités du programme."
+         data-en="Research, monitoring and evaluation support, including programme activity coordination.">
+         Appui à la recherche, au suivi-évaluation et à la coordination des activités du programme.
+      </p>
+    </article>
+    <article>
+      <h3>Community Development Programmes</h3>
+      <p>2016–2023</p>
+      <p data-fr="Participation au suivi des interventions communautaires, à la collecte et à l'analyse des données."
+         data-en="Contribution to community programme monitoring, data collection and analysis.">
+         Participation au suivi des interventions communautaires, à la collecte et à l'analyse des données.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title" data-fr="Portfolio de projets" data-en="Project Portfolio">Portfolio de projets</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>01. Malaria Data Analysis</h3>
+      <p data-fr="Analyse des indicateurs de lutte contre le paludisme : couverture, interventions et suivi des performances."
+         data-en="Analysis of malaria programme indicators: coverage, interventions and performance monitoring.">
+         Analyse des indicateurs de lutte contre le paludisme : couverture, interventions et suivi des performances.
+      </p>
+      <span class="tag">Excel</span><span class="tag">Power BI</span>
+    </div>
+    <div class="card">
+      <h3>02. Health Data Quality</h3>
+      <p data-fr="Validation, triangulation et contrôle qualité des données sanitaires issues des systèmes de collecte."
+         data-en="Validation, triangulation and quality assurance of health data from reporting systems.">
+         Validation, triangulation et contrôle qualité des données sanitaires issues des systèmes de collecte.
+      </p>
+      <span class="tag">DHIS2</span><span class="tag">Excel</span>
+    </div>
+    <div class="card">
+      <h3>03. MEAL Framework</h3>
+      <p data-fr="Conception d'outils de suivi des indicateurs et de cadres de suivi-évaluation des projets."
+         data-en="Development of indicator tracking tools and project monitoring and evaluation frameworks.">
+         Conception d'outils de suivi des indicateurs et de cadres de suivi-évaluation des projets.
+      </p>
+      <span class="tag">MEAL</span><span class="tag">Research</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title" data-fr="Formation & Certifications" data-en="Education & Certifications">Formation & Certifications</h2>
+  <div class="about">
+    <p><strong>Master I – Sciences Politiques</strong><br>Administration et politiques publiques</p>
+    <br>
+    <p><strong>IPM Marrakech – 2025</strong><br>Data Analytics | Proximity Management | Qualiopi</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Chrétien Nkoue Mbangue – Professional Portfolio</p>
+  <p>Research | MEAL | Data Analytics | Development</p>
+  <p>Cameroon</p>
+</footer>
+
+<script>
+let currentLanguage = "fr";
+
+function toggleLanguage() {
+  currentLanguage = currentLanguage === "fr" ? "en" : "fr";
+  document.documentElement.lang = currentLanguage;
+  document.querySelectorAll("[data-fr]").forEach(element => {
+    element.textContent = element.getAttribute("data-" + currentLanguage);
+  });
+}
+</script>
+
+</body>
+</html>
